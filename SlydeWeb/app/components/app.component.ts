@@ -7,7 +7,7 @@ import {HomeComponent} from './home/home.component';
 @Component({
     selector: 'my-app',
     template: `
-     <h1>{{title}}</h1>
+     <h1>Routes</h1>
      <nav>
         <a [routerLink]="['/login']">login</a>
         <a [routerLink]="['/home']">home</a>
