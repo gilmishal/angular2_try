@@ -24,7 +24,7 @@ export class AppComponent implements OnInit {
     constructor(private router: Router) { }
 
     ngOnInit() {
-        this.router.navigate(['/home']);
+        this.router.navigate(['/login']);
     }
 
 }
