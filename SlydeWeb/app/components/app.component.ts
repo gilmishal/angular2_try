@@ -24,6 +24,9 @@ export class AppComponent implements OnInit {
     constructor(private router: Router) { }
 
     ngOnInit() {
+        if (window.location.pathname !== '/') {
+            return;
+        }
         this.router.navigate(['/login']);
     }
 
